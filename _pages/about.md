@@ -1,8 +1,11 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle:
+subtitle: >
+  Assistant Professor (Incoming), <a href="https://www.polyu.edu.hk/beee/">Building Environment and Energy Engineering</a>, <a href="https://www.polyu.edu.hk/en/">Hong Kong PolyU</a>
+recruitment: >
+  <strong>I’m looking for students and researchers to join my group in 2027!</strong> Please see <a href="/opportunities/">Opportunities</a> for more details.
 
 profile:
   align: left
@@ -17,17 +20,6 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-I am a Michael Hammer Postdoctoral Fellow at MIT <a href='https://idss.mit.edu/'>Institute for Data, System, and Society</a>. I am also part of the <a href='https://lids.mit.edu/'>Laboratory for Information and Decision Systems</a> and the <a href='https://earthintelligence.mit.edu/'>Earth Intelligence Lab</a>.
+My research lies at the intersection of **artificial intelligence**, **energy**, **environment**, and **sustainability**. I combine AI, physical science, and engineering to better understand, predict, and make decisions about energy and environmental systems. My work spans vision-based solar energy forecasting, life-cycle assessment of emerging energy technologies, and geospatial analytics for sustainable development.
 
-Previously, I received my Ph.D. in Energy Science and Engineering from Stanford University in 2023 and my M.A.Sc in Chemical Engineering from the University of British Columbia in 2018. I obtained my B.Eng. in Environmental Engineering from Harbin Institute of Technology in 2015.
-
-My research lies at the interface of **energy systems**, **sustainability**, and **artificial intelligence**. I use novel data and computational algorithms to study the interplay between energy and the environment. Specifically, I focus on understanding
-
-- **how environmnetal factors, particularly weather and climate, influence energy systems**. This line of research leverages **multimodal data** (e.g., remote sensing imagery, weather and climate observations) and advanced **machine learning** methods to assess renewable resource availability, forecast energy generation, and further optimize the design and operation of more reliable and resilient energy systems.
-
-- **how energy systems, in turn, impact the environment.** This research thread combines **system modeling** with **life cycle analysis** to quantify the environmental and socioeconomic impacts of emerging energy technologies and services. It also employs **remote sensing** and **machine learning** to monitor the energy transition, e.g., mapping energy facilities, tracking energy emissions, to ensure that energy deployments align with sustainable development goals.
-
-<!--
-(1) improve renewable energy systems management under changing weather and climate, and (2) quantify the environmental and socioeconomic impacts of energy.
-
--->
+Previously, I was a Michael Hammer Postdoctoral Associate at MIT, affiliated with the Institute for Data, Systems, and Society and the Laboratory for Information and Decision Systems. I earned my PhD in Energy Science and Engineering from Stanford University and MASc in Chemical Engineering from the University of British Columbia. I obtained my BEng in Environmental Engineering from Harbin Institute of Technology.

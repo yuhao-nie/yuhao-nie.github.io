@@ -227,6 +227,24 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
+.about-header {
+  margin-bottom: 1rem;
+
+  .post-title {
+    font-size: clamp(1.75rem, 4.5vw, 2.5rem);
+    margin-bottom: 0.5rem;
+  }
+
+  .desc {
+    font-size: 1rem;
+    margin-bottom: 0;
+  }
+
+  .desc + .about-recruitment {
+    margin-top: 1rem;
+  }
+}
+
 .post-description {
   margin-bottom: 2rem;
   font-size: 0.875rem;

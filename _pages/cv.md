@@ -1,7 +1,7 @@
 ---
 layout: cv
-permalink: /assets/pdf/CV_YuhaoNie.pdf
-title: cv
+permalink: /cv/
+title: CV
 nav: true
 nav_order: 1
 cv_pdf: CV_YuhaoNie.pdf
